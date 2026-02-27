@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_documentation element="amount" label="amount" language="en" table="x_1927962_teste_0_credit_requests">
+        <sys_documentation action="INSERT_OR_UPDATE">
+            <element>amount</element>
+            <help/>
+            <hint/>
+            <label>amount</label>
+            <language>en</language>
+            <name>x_1927962_teste_0_credit_requests</name>
+            <plural/>
+            <sys_class_name>sys_documentation</sys_class_name>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-02-26 16:51:40</sys_created_on>
+            <sys_mod_count>4</sys_mod_count>
+            <sys_name>amount</sys_name>
+            <sys_package display_value="Teste SAP" source="x_1927962_teste_0">4e046b25c3dbb250e6e2b1f1b4013194</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="Teste SAP">4e046b25c3dbb250e6e2b1f1b4013194</sys_scope>
+            <sys_update_name>sys_documentation_x_1927962_teste_0_credit_requests_amount_en</sys_update_name>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-02-26 16:51:41</sys_updated_on>
+            <url/>
+            <url_target/>
+        </sys_documentation>
+    </sys_documentation>
+</record_update>

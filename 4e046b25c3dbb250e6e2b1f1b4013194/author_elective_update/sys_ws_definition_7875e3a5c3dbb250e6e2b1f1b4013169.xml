@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_ws_definition">
+    <sys_ws_definition action="DELETE">
+        <active>true</active>
+        <base_uri>/api/x_1927962_teste_0/create_credit_request</base_uri>
+        <consumes>application/json,application/xml,text/xml</consumes>
+        <consumes_customized>false</consumes_customized>
+        <default_version>No active default version</default_version>
+        <doc_link/>
+        <enforce_acl>cf9d01d3e73003009d6247e603f6a990</enforce_acl>
+        <is_versioned>false</is_versioned>
+        <name>Create Credit Request</name>
+        <namespace>x_1927962_teste_0</namespace>
+        <produces>application/json,application/xml,text/xml</produces>
+        <produces_customized>false</produces_customized>
+        <service_id>create_credit_request</service_id>
+        <short_description/>
+        <sys_class_name>sys_ws_definition</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-02-26 15:02:12</sys_created_on>
+        <sys_id>7875e3a5c3dbb250e6e2b1f1b4013169</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Create Credit Request</sys_name>
+        <sys_package display_value="Teste SAP" source="x_1927962_teste_0">4e046b25c3dbb250e6e2b1f1b4013194</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Teste SAP">4e046b25c3dbb250e6e2b1f1b4013194</sys_scope>
+        <sys_update_name>sys_ws_definition_7875e3a5c3dbb250e6e2b1f1b4013169</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-02-26 15:02:12</sys_updated_on>
+    </sys_ws_definition>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Teste SAP">4e046b25c3dbb250e6e2b1f1b4013194</application>
+        <file_path/>
+        <instance_id>9ac826ee1bc2351065324089bd4bcb00</instance_id>
+        <instance_name>dev193828</instance_name>
+        <name>sys_ws_definition_7875e3a5c3dbb250e6e2b1f1b4013169</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_ws_definition"><sys_ws_definition action="INSERT_OR_UPDATE"><active>true</active><base_uri>/api/x_1927962_teste_0/create_credit_request</base_uri><consumes>application/json,application/xml,text/xml</consumes><consumes_customized>false</consumes_customized><default_version>No active default version</default_version><doc_link/><enforce_acl>cf9d01d3e73003009d6247e603f6a990</enforce_acl><is_versioned>false</is_versioned><name>Create Credit Request</name><namespace>x_1927962_teste_0</namespace><produces>application/json,application/xml,text/xml</produces><produces_customized>false</produces_customized><service_id>create_credit_request</service_id><short_description/><sys_class_name>sys_ws_definition</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-02-26 15:02:12</sys_created_on><sys_id>7875e3a5c3dbb250e6e2b1f1b4013169</sys_id><sys_mod_count>0</sys_mod_count><sys_name>Create Credit Request</sys_name><sys_package display_value="Teste SAP" source="x_1927962_teste_0">4e046b25c3dbb250e6e2b1f1b4013194</sys_package><sys_policy/><sys_scope display_value="Teste SAP">4e046b25c3dbb250e6e2b1f1b4013194</sys_scope><sys_update_name>sys_ws_definition_7875e3a5c3dbb250e6e2b1f1b4013169</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-02-26 15:02:12</sys_updated_on></sys_ws_definition></record_update>]]></payload>
+        <payload_hash>780290762</payload_hash>
+        <record_name>Create Credit Request</record_name>
+        <reverted_from/>
+        <source>c2046b25c3dbb250e6e2b1f1b401319e</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-02-26 15:02:12</sys_created_on>
+        <sys_id>7d46e369c3dbb250e6e2b1f1b4013165</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>19c9a78c5dd0000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-02-26 15:02:12</sys_updated_on>
+        <type>Scripted REST API</type>
+        <update_guid>3d46e3693adbb2504d28f7db08bdc764</update_guid>
+        <update_guid_history>3d46e3693adbb2504d28f7db08bdc764:780290762</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete/>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-02-26 16:35:24</sys_created_on>
+        <sys_db_object display_value="" name="sys_ws_definition">sys_ws_definition</sys_db_object>
+        <sys_id>2c352969e3314bd2b1e6562adec4f259</sys_id>
+        <sys_metadata>7875e3a5c3dbb250e6e2b1f1b4013169</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Create Credit Request</sys_name>
+        <sys_package display_value="Teste SAP" source="x_1927962_teste_0">4e046b25c3dbb250e6e2b1f1b4013194</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="Teste SAP">4e046b25c3dbb250e6e2b1f1b4013194</sys_scope>
+        <sys_scope_delete display_value="">543ba890d9a44d71895e7fc35a2859d9</sys_scope_delete>
+        <sys_update_name>sys_ws_definition_7875e3a5c3dbb250e6e2b1f1b4013169</sys_update_name>
+        <sys_update_version display_value="sys_ws_definition_7875e3a5c3dbb250e6e2b1f1b4013169">7d46e369c3dbb250e6e2b1f1b4013165</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-02-26 16:35:24</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

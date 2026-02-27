@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="07c4a3a5c3dbb250e6e2b1f1b401315e" label="Credit Requests" max_length="40" name="x_1927962_teste_0_credit_requests" type="collection">
+        <element label="amount" mandatory="true" max_length="38" name="amount" type="decimal"/>
+        <element label="sap_id" mandatory="true" max_length="40" name="sap_id" type="integer"/>
+        <element label="status" mandatory="true" max_length="40" name="status" type="string"/>
+    </element>
+</database>
